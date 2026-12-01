@@ -1,3 +1,5 @@
+<img src="docs/logo/bplplus-logo.png" alt="BPL Plus logo" width="120" align="right">
+
 # BPL Plus
 
 **Your own activities in the BPL Business Process Designer.**
